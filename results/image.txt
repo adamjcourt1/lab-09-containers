@@ -1,0 +1,15 @@
+Name:      ghcr.io/adamjcourt1/book-analysis:0.1.0
+MediaType: application/vnd.oci.image.index.v1+json
+Digest:    sha256:53ae7fa3998c069e079df883775e91cfb2d074d1bfa946e555d13ccc2b9153dc
+           
+Manifests: 
+  Name:        ghcr.io/adamjcourt1/book-analysis:0.1.0@sha256:c94f99458ed163e2ff1e44a144661f5786c1024abf4e6e7c238d556087127784
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/arm64
+               
+  Name:        ghcr.io/adamjcourt1/book-analysis:0.1.0@sha256:3e3d0d6cc64bf3f1b33a1f9e4d82fa4c11a408fbbdae2fd69e1391950cbe0279
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations: 
+    vnd.docker.reference.digest: sha256:c94f99458ed163e2ff1e44a144661f5786c1024abf4e6e7c238d556087127784
+    vnd.docker.reference.type:   attestation-manifest
